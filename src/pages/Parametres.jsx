@@ -5,6 +5,7 @@ import {
   Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter
 } from '../components/ui/dialog'
 import { getDisponibilites, saveDisponibilites, getPreferences, savePreferences, reinitialiserDonnees, exporterDonnees } from '../utils/storage'
+import { annulerSync, sauvegarderTout } from '../utils/cloud'
 import { toast } from 'sonner'
 
 // ─── Toggle personnalisé (remplace Radix Switch) ──────────────────────────────
@@ -93,11 +94,20 @@ export default function Parametres() {
     toast.success('Paramètres sauvegardés !')
   }
 
-  function reset() {
-    reinitialiserDonnees()
+  async function reset() {
     setConfirmReset(false)
+    // Annuler le debounce en cours pour éviter qu'une ancienne sync écrase les nouvelles données
+    annulerSync()
+    // Écrire les données de démo en localStorage
+    reinitialiserDonnees()
+    // Forcer la sync vers Supabase immédiatement (avant le rechargement)
+    try {
+      await sauvegarderTout()
+    } catch (e) {
+      console.warn('Sync reset échouée:', e)
+    }
     toast.success('Données réinitialisées')
-    setTimeout(() => window.location.reload(), 500)
+    setTimeout(() => window.location.reload(), 400)
   }
 
   return (

@@ -37,6 +37,14 @@ export function definirUtilisateur(uid) {
   utilisateurId = uid
 }
 
+// Annule le timer de sync en cours (utile avant une réinitialisation)
+export function annulerSync() {
+  if (timerSync) {
+    clearTimeout(timerSync)
+    timerSync = null
+  }
+}
+
 // Planifie une synchronisation dans 2 secondes
 // Si appelé plusieurs fois rapidement, remet le timer à zéro (debounce)
 export function planifierSync() {
