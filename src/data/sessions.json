@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sess_001",
+    "matiereId": "mat_001",
+    "date": "2026-06-09T09:00:00.000Z",
+    "duree": 45,
+    "terminee": true,
+    "note": 3
+  },
+  {
+    "id": "sess_002",
+    "matiereId": "mat_002",
+    "date": "2026-06-09T14:00:00.000Z",
+    "duree": 45,
+    "terminee": false,
+    "note": 0
+  },
+  {
+    "id": "sess_003",
+    "matiereId": "mat_005",
+    "date": "2026-06-09T16:00:00.000Z",
+    "duree": 45,
+    "terminee": false,
+    "note": 0
+  },
+  {
+    "id": "sess_004",
+    "matiereId": "mat_001",
+    "date": "2026-06-10T09:00:00.000Z",
+    "duree": 45,
+    "terminee": false,
+    "note": 0
+  },
+  {
+    "id": "sess_005",
+    "matiereId": "mat_003",
+    "date": "2026-06-10T14:00:00.000Z",
+    "duree": 45,
+    "terminee": false,
+    "note": 0
+  },
+  {
+    "id": "sess_006",
+    "matiereId": "mat_002",
+    "date": "2026-06-11T10:00:00.000Z",
+    "duree": 45,
+    "terminee": false,
+    "note": 0
+  }
+]

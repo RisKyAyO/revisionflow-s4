@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dev_001",
+    "matiereId": "mat_002",
+    "titre": "Compte-rendu TP Physique — Oscillations",
+    "dateRendu": "2026-06-12T23:59:00.000Z",
+    "termine": false
+  },
+  {
+    "id": "dev_002",
+    "matiereId": "mat_001",
+    "titre": "Exercices Maths — Série 4 (intégrales)",
+    "dateRendu": "2026-06-14T23:59:00.000Z",
+    "termine": false
+  },
+  {
+    "id": "dev_003",
+    "matiereId": "mat_003",
+    "titre": "Rapport projet web — RevisionFlow",
+    "dateRendu": "2026-06-09T23:59:00.000Z",
+    "termine": false
+  },
+  {
+    "id": "dev_004",
+    "matiereId": "mat_004",
+    "titre": "Synthèse article anglais",
+    "dateRendu": "2026-06-18T23:59:00.000Z",
+    "termine": true
+  }
+]

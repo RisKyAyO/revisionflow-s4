@@ -1,0 +1,47 @@
+[
+  {
+    "id": "mat_001",
+    "nom": "Mathématiques",
+    "couleur": "#6366F1",
+    "emoji": "📐",
+    "maitrise": 2,
+    "heuresTotal": 8,
+    "dateCreation": "2026-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "mat_002",
+    "nom": "Physique",
+    "couleur": "#E11D6A",
+    "emoji": "⚗️",
+    "maitrise": 3,
+    "heuresTotal": 6,
+    "dateCreation": "2026-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "mat_003",
+    "nom": "Informatique",
+    "couleur": "#0EA5B0",
+    "emoji": "💻",
+    "maitrise": 4,
+    "heuresTotal": 10,
+    "dateCreation": "2026-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "mat_004",
+    "nom": "Anglais",
+    "couleur": "#D97706",
+    "emoji": "🌍",
+    "maitrise": 4,
+    "heuresTotal": 4,
+    "dateCreation": "2026-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "mat_005",
+    "nom": "Chimie",
+    "couleur": "#F97316",
+    "emoji": "🧪",
+    "maitrise": 1,
+    "heuresTotal": 3,
+    "dateCreation": "2026-01-15T10:00:00.000Z"
+  }
+]

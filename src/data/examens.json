@@ -1,0 +1,37 @@
+[
+  {
+    "id": "exam_001",
+    "matiereId": "mat_001",
+    "date": "2026-06-20T08:00:00.000Z",
+    "lieu": "Amphi A",
+    "notes": "Chapitres 1 à 6 — Analyse et algèbre linéaire"
+  },
+  {
+    "id": "exam_002",
+    "matiereId": "mat_002",
+    "date": "2026-06-23T14:00:00.000Z",
+    "lieu": "Salle B12",
+    "notes": "Mécanique et thermodynamique"
+  },
+  {
+    "id": "exam_003",
+    "matiereId": "mat_003",
+    "date": "2026-06-25T09:00:00.000Z",
+    "lieu": "Salle Informatique",
+    "notes": "Algorithmique et structures de données"
+  },
+  {
+    "id": "exam_004",
+    "matiereId": "mat_004",
+    "date": "2026-06-27T10:00:00.000Z",
+    "lieu": "Amphi C",
+    "notes": "Expression orale et compréhension écrite"
+  },
+  {
+    "id": "exam_005",
+    "matiereId": "mat_005",
+    "date": "2026-06-30T08:00:00.000Z",
+    "lieu": "Labo Chimie",
+    "notes": "Chimie organique — réactions et mécanismes"
+  }
+]
