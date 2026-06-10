@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, cloneElement, isValidElement } from 'react'
+import { createPortal } from 'react-dom'
 import { X } from 'lucide-react'
 
 const DialogContext = createContext(null)
@@ -69,7 +70,7 @@ export function DialogContent({ children, className, style, ...props }) {
 
   if (!open) return null
 
-  return (
+  return createPortal(
     <>
       {/* Overlay sombre */}
       <div
@@ -127,7 +128,8 @@ export function DialogContent({ children, className, style, ...props }) {
           <X size={16} />
         </button>
       </div>
-    </>
+    </>,
+    document.body
   )
 }
 
